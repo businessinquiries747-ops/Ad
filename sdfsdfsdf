@@ -1,0 +1,23 @@
+<div class="mb-5">
+    <input type="checkbox" id="opis-toggle-{{ $product['id'] }}" class="peer hidden">
+
+    <div class="relative">
+        <p class="text-[15px] text-[#555] leading-[1.65] line-clamp-3 peer-checked:line-clamp-none">
+            {{ $product['description'] }}
+        </p>
+        <div class="pointer-events-none absolute left-0 right-0 bottom-0 h-10 peer-checked:hidden"
+             style="background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, #ffffff 95%);">
+        </div>
+    </div>
+
+    <label for="opis-toggle-{{ $product['id'] }}"
+           class="mt-1.5 inline-flex items-center gap-1 text-[15px] font-medium text-[#777] hover:text-[#111] transition-colors cursor-pointer select-none">
+        <span class="border-b border-dotted border-current">
+            <span class="peer-checked:hidden">više</span>
+        </span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+    </label>
+</div>
